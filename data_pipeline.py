@@ -1,6 +1,5 @@
 # -*- coding: utf-8 -*-
-""" DATA PIPELINE PYTHON COMPLETE DATASE GEN AI HACKATHON
-"""
+""" DATA PIPELINE PYTHON COMPLETE DATASE GEN AI HACKATHON """
 
 import pandas as pd
 print("Pandas loaded successfully!")
