@@ -55,7 +55,7 @@ innomatics-genai-internship-hackathon/
 - Data transformation and normalization.
 - Modular pipeline architecture.
 
-### Generative AI Integration
+### GENERATIVE AI INTEGRATION
 
 - Prompt engineering techniques.
 - Context-aware response generation.
