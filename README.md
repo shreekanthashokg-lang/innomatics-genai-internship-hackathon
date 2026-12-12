@@ -1,6 +1,6 @@
 # 🚀 Innomatics GenAI Internship Hackathon
 
-## 📌 Project Overview
+## 📌 PROJECT OVERVIEW
 
 This repository contains the solution developed for the **Innomatics GenAI Internship Hackathon**. The project demonstrates the implementation of a Generative AI-powered workflow that combines data processing, intelligent information retrieval, and LLM-based response generation to solve real-world business problems.
 
@@ -8,7 +8,7 @@ The solution is designed to showcase practical applications of Generative AI, in
 
 ---
 
-## 🎯 Objectives
+## 🎯 OBJECTIVES
 
 The primary objectives of this project are:
 
