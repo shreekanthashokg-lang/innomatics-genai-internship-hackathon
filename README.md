@@ -45,7 +45,7 @@ innomatics-genai-internship-hackathon/
 
 ---
 
-## 🔥 Key Features
+## 🔥 KEY FEATURES
 
 ### DATA PROCESSING PIPELINE
 
