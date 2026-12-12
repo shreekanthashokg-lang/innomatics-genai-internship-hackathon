@@ -47,7 +47,7 @@ innomatics-genai-internship-hackathon/
 
 ## 🔥 Key Features
 
-### Data Processing Pipeline
+### DATA PROCESSING PIPELINE
 
 - Automated data ingestion workflow.
 - Data cleansing and preprocessing.
