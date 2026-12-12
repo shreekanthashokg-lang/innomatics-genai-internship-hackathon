@@ -139,7 +139,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 Running the Project
+## 🚀 PROCESS OF RUNNING THE PROJECT
 
 ### Run Jupyter Notebook
 
