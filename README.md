@@ -203,7 +203,7 @@ The implemented solution demonstrates:
 - Scalable workflow design.
 - Practical application of GenAI technologies.
 
-The notebook includes detailed experimentation, observations, and result interpretation.
+THESE NOTEBOOK INCLUDES DETAILED EXPERIMENTATION, observations, and result interpretation.
 
 ---
 
