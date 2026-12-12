@@ -73,7 +73,7 @@ innomatics-genai-internship-hackathon/
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ USED TECH TOOLS
 
 ### Programming Language
 
