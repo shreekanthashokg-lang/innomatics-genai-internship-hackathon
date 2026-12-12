@@ -111,7 +111,7 @@ git clone https://github.com/<your-username>/innomatics-genai-internship-hackath
 cd innomatics-genai-internship-hackathon
 ```
 
-### Create Virtual Environment
+### CRAETING VIRTUAL ENVIRONMENT
 
 ```bash
 python -m venv venv
