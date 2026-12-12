@@ -79,7 +79,7 @@ innomatics-genai-internship-hackathon/
 
 - Python 3.x
 
-### Data Processing Libraries
+### DATA PROCESSING LIBRARIES
 
 - Pandas
 - NumPy
